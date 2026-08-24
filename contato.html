@@ -1,0 +1,1746 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vellure — Contato</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #181818;
+    --white: #ffffff;
+    --cream: #f5f1ec;
+    --brown: #9c5b46;
+    --brown-dark: #774434;
+    --gray: #777;
+    --light: #eeeeee;
+    --serif: "Playfair Display", serif;
+    --sans: "DM Sans", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--sans);
+    color: var(--black);
+    background: white;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+    font-family: inherit;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+header {
+    height: 82px;
+
+    padding: 0 7%;
+
+    background: white;
+
+    border-bottom: 1px solid #eeeeee;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.logo-mark {
+    width: 39px;
+    height: 39px;
+
+    border: 1px solid var(--black);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: var(--serif);
+    font-size: 23px;
+}
+
+.logo-text strong {
+    display: block;
+
+    font-size: 16px;
+
+    letter-spacing: 3px;
+}
+
+.logo-text span {
+    display: block;
+
+    color: #999;
+
+    font-size: 7px;
+
+    letter-spacing: 3px;
+
+    margin-top: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 36px;
+}
+
+nav a {
+    position: relative;
+
+    padding: 10px 0;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+nav a::after {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    bottom: 2px;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--brown);
+
+    transition: .3s;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+
+    gap: 19px;
+}
+
+.header-actions button {
+    background: none;
+
+    border: none;
+
+    cursor: pointer;
+
+    font-size: 16px;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+
+/* =========================================================
+   BREADCRUMB
+========================================================= */
+
+.breadcrumb {
+    padding: 19px 8%;
+
+    border-bottom: 1px solid #eeeeee;
+
+    color: #999;
+
+    font-size: 10px;
+}
+
+.breadcrumb a {
+    color: var(--black);
+
+    font-weight: 600;
+}
+
+.breadcrumb span {
+    margin: 0 10px;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.contact-hero {
+    min-height: 390px;
+
+    background: var(--cream);
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+}
+
+.contact-hero-content {
+    padding: 65px 10%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+}
+
+.eyebrow {
+    color: var(--brown);
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 18px;
+}
+
+.contact-hero h1 {
+    font-family: var(--serif);
+
+    font-size: clamp(50px, 6vw, 72px);
+
+    font-weight: 500;
+
+    line-height: 1;
+
+    margin-bottom: 22px;
+}
+
+.contact-hero h1 em {
+    color: var(--brown);
+}
+
+.contact-hero p {
+    max-width: 450px;
+
+    color: #777;
+
+    font-size: 13px;
+
+    line-height: 1.8;
+}
+
+.contact-hero-image {
+    overflow: hidden;
+}
+
+.contact-hero-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform .7s ease;
+}
+
+.contact-hero-image:hover img {
+    transform: scale(1.03);
+}
+
+
+/* =========================================================
+   CONTACT CONTENT
+========================================================= */
+
+.contact-section {
+    padding: 90px 8%;
+}
+
+.contact-grid {
+    display: grid;
+
+    grid-template-columns: .85fr 1.4fr;
+
+    gap: 80px;
+
+    max-width: 1200px;
+
+    margin: auto;
+}
+
+
+/* =========================================================
+   INFORMATION
+========================================================= */
+
+.contact-info h2 {
+    font-family: var(--serif);
+
+    font-size: 38px;
+
+    font-weight: 500;
+
+    margin-bottom: 15px;
+}
+
+.contact-info > p {
+    color: #888;
+
+    font-size: 11px;
+
+    line-height: 1.8;
+
+    max-width: 350px;
+
+    margin-bottom: 35px;
+}
+
+.info-item {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 16px;
+
+    padding: 18px 0;
+
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.info-icon {
+    width: 40px;
+    height: 40px;
+
+    flex-shrink: 0;
+
+    background: var(--cream);
+
+    color: var(--brown);
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 13px;
+}
+
+.info-item h4 {
+    font-size: 10px;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 5px;
+}
+
+.info-item p,
+.info-item a {
+    color: #888;
+
+    font-size: 10px;
+
+    line-height: 1.6;
+}
+
+.info-item a:hover {
+    color: var(--brown);
+}
+
+
+/* =========================================================
+   SOCIAL
+========================================================= */
+
+.contact-social {
+    margin-top: 30px;
+}
+
+.contact-social h4 {
+    font-size: 10px;
+
+    letter-spacing: 1.5px;
+
+    margin-bottom: 13px;
+}
+
+.social-icons {
+    display: flex;
+
+    gap: 8px;
+}
+
+.social-icons a {
+    width: 36px;
+    height: 36px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 11px;
+
+    transition: .3s;
+}
+
+.social-icons a:hover {
+    background: var(--black);
+
+    color: white;
+
+    border-color: var(--black);
+}
+
+
+/* =========================================================
+   FORMULÁRIO
+========================================================= */
+
+.contact-form-wrapper {
+    background: #faf9f7;
+
+    padding: 45px;
+}
+
+.contact-form-wrapper h2 {
+    font-family: var(--serif);
+
+    font-size: 34px;
+
+    font-weight: 500;
+
+    margin-bottom: 8px;
+}
+
+.form-subtitle {
+    color: #999;
+
+    font-size: 10px;
+
+    margin-bottom: 30px;
+}
+
+.form-row {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 18px;
+}
+
+.form-group {
+    margin-bottom: 19px;
+}
+
+.form-group label {
+    display: block;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+
+    border: 1px solid #dedbd7;
+
+    background: white;
+
+    padding: 13px 14px;
+
+    outline: none;
+
+    font-size: 11px;
+
+    color: var(--black);
+
+    transition: .25s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: var(--brown);
+}
+
+.form-group textarea {
+    height: 135px;
+
+    resize: vertical;
+}
+
+.submit-button {
+    width: 100%;
+
+    border: none;
+
+    background: var(--black);
+
+    color: white;
+
+    padding: 15px;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.8px;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 10px;
+
+    transition: .3s;
+}
+
+.submit-button:hover {
+    background: var(--brown);
+}
+
+.form-message {
+    display: none;
+
+    margin-top: 15px;
+
+    padding: 13px;
+
+    background: #eee9e3;
+
+    color: #66534a;
+
+    text-align: center;
+
+    font-size: 10px;
+}
+
+.form-message.show {
+    display: block;
+}
+
+
+/* =========================================================
+   FAQ
+========================================================= */
+
+.faq-section {
+    background: var(--cream);
+
+    padding: 85px 8%;
+}
+
+.faq-heading {
+    text-align: center;
+
+    margin-bottom: 45px;
+}
+
+.faq-heading h2 {
+    font-family: var(--serif);
+
+    font-size: 40px;
+
+    font-weight: 500;
+
+    margin-top: 5px;
+}
+
+.faq-container {
+    max-width: 850px;
+
+    margin: auto;
+}
+
+.faq-item {
+    background: white;
+
+    border-bottom: 1px solid #ddd;
+}
+
+.faq-question {
+    width: 100%;
+
+    border: none;
+
+    background: white;
+
+    padding: 21px 22px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    text-align: left;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.faq-question i {
+    color: var(--brown);
+
+    transition: transform .3s;
+}
+
+.faq-answer {
+    max-height: 0;
+
+    overflow: hidden;
+
+    transition: max-height .35s ease;
+}
+
+.faq-answer p {
+    padding: 0 22px 20px;
+
+    color: #888;
+
+    font-size: 10px;
+
+    line-height: 1.8;
+}
+
+.faq-item.open .faq-question i {
+    transform: rotate(45deg);
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+    background: #171717;
+
+    color: white;
+}
+
+.footer-main {
+    padding: 65px 8%;
+
+    display: grid;
+
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+
+    gap: 50px;
+}
+
+.footer-main .logo-mark {
+    border-color: white;
+}
+
+.footer-description {
+    max-width: 240px;
+
+    color: #888;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+
+    margin: 20px 0;
+}
+
+.socials {
+    display: flex;
+
+    gap: 8px;
+}
+
+.socials a {
+    width: 34px;
+    height: 34px;
+
+    border: 1px solid #444;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    font-size: 11px;
+
+    transition: .25s;
+}
+
+.socials a:hover {
+    background: white;
+
+    color: black;
+}
+
+.footer-column {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 11px;
+}
+
+.footer-column h4 {
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 7px;
+}
+
+.footer-column a,
+.footer-column p {
+    color: #888;
+
+    font-size: 10px;
+}
+
+.footer-column a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    padding: 20px 8%;
+
+    border-top: 1px solid #292929;
+
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #666;
+
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   RESPONSIVO
+========================================================= */
+
+@media (max-width: 900px) {
+
+    nav {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: block;
+    }
+
+    .contact-hero {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-hero-image {
+        height: 380px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+
+        gap: 55px;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    header {
+        height: 72px;
+
+        padding: 0 6%;
+    }
+
+    .logo-text strong {
+        font-size: 14px;
+    }
+
+    .contact-hero-content {
+        padding: 55px 7%;
+    }
+
+    .contact-hero h1 {
+        font-size: 50px;
+    }
+
+    .contact-hero-image {
+        height: 310px;
+    }
+
+    .contact-section {
+        padding: 65px 6%;
+    }
+
+    .contact-grid {
+        gap: 45px;
+    }
+
+    .contact-form-wrapper {
+        padding: 28px 20px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .faq-section {
+        padding: 65px 6%;
+    }
+
+    .faq-heading h2 {
+        font-size: 34px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header>
+
+    <a href="index.html" class="logo">
+
+        <div class="logo-mark">
+            V
+        </div>
+
+        <div class="logo-text">
+
+            <strong>
+                VELLURE
+            </strong>
+
+            <span>
+                CALÇADOS
+            </span>
+
+        </div>
+
+    </a>
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="calçados.html">
+            Calçados
+        </a>
+
+        <a href="categorias.html">
+            Categorias
+        </a>
+
+        <a href="contato.html" class="active">
+            Contato
+        </a>
+
+    </nav>
+
+
+    <div class="header-actions">
+
+        <button id="searchButton">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <button>
+            <i class="fa-regular fa-user"></i>
+        </button>
+
+        <button>
+            <i class="fa-solid fa-bag-shopping"></i>
+        </button>
+
+        <button class="mobile-menu" id="mobileMenu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     BREADCRUMB
+========================================================= -->
+
+<div class="breadcrumb">
+
+    <a href="index.html">
+        Home
+    </a>
+
+    <span>/</span>
+
+    Contato
+
+</div>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section class="contact-hero">
+
+    <div class="contact-hero-content">
+
+        <div class="eyebrow">
+            ESTAMOS AQUI PARA VOCÊ
+        </div>
+
+        <h1>
+            Vamos
+            <em>conversar.</em>
+        </h1>
+
+        <p>
+            Tem alguma dúvida sobre nossos produtos,
+            pedidos ou precisa de ajuda para encontrar
+            o par perfeito? Nossa equipe está pronta
+            para ajudar.
+        </p>
+
+    </div>
+
+
+    <div class="contact-hero-image">
+
+        <img
+        src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1400&q=90"
+        alt="Calçados Vellure">
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CONTATO
+========================================================= -->
+
+<section class="contact-section">
+
+    <div class="contact-grid">
+
+
+        <!-- =================================================
+             INFORMAÇÕES
+        ================================================== -->
+
+        <div class="contact-info">
+
+            <div class="eyebrow">
+                FALE CONOSCO
+            </div>
+
+            <h2>
+                Entre em contato
+            </h2>
+
+            <p>
+                Escolha o canal que preferir ou envie
+                uma mensagem diretamente pelo formulário.
+                Será um prazer atender você.
+            </p>
+
+
+            <!-- TELEFONE -->
+
+            <div class="info-item">
+
+                <div class="info-icon">
+                    <i class="fa-solid fa-phone"></i>
+                </div>
+
+                <div>
+
+                    <h4>
+                        TELEFONE
+                    </h4>
+
+                    <a href="tel:+5521999999999">
+                        (21) 99999-9999
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- EMAIL -->
+
+            <div class="info-item">
+
+                <div class="info-icon">
+                    <i class="fa-regular fa-envelope"></i>
+                </div>
+
+                <div>
+
+                    <h4>
+                        E-MAIL
+                    </h4>
+
+                    <a href="mailto:contato@vellure.com.br">
+                        contato@vellure.com.br
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- ENDEREÇO -->
+
+            <div class="info-item">
+
+                <div class="info-icon">
+                    <i class="fa-solid fa-location-dot"></i>
+                </div>
+
+                <div>
+
+                    <h4>
+                        NOSSA LOJA
+                    </h4>
+
+                    <p>
+                        Rua das Flores, 250<br>
+                        Icaraí — Niterói, RJ
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- HORÁRIO -->
+
+            <div class="info-item">
+
+                <div class="info-icon">
+                    <i class="fa-regular fa-clock"></i>
+                </div>
+
+                <div>
+
+                    <h4>
+                        HORÁRIO DE ATENDIMENTO
+                    </h4>
+
+                    <p>
+                        Segunda a sábado<br>
+                        09:00 às 19:00
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- REDES -->
+
+            <div class="contact-social">
+
+                <h4>
+                    SIGA A VELLURE
+                </h4>
+
+                <div class="social-icons">
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================================
+             FORMULÁRIO
+        ================================================== -->
+
+        <div class="contact-form-wrapper">
+
+            <div class="eyebrow">
+                MENSAGEM
+            </div>
+
+            <h2>
+                Como podemos ajudar?
+            </h2>
+
+            <p class="form-subtitle">
+                Preencha os campos abaixo e fale com nossa equipe.
+            </p>
+
+
+            <form id="contactForm">
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="name">
+                            NOME
+                        </label>
+
+                        <input
+                        type="text"
+                        id="name"
+                        placeholder="Seu nome"
+                        required>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            E-MAIL
+                        </label>
+
+                        <input
+                        type="email"
+                        id="email"
+                        placeholder="seu@email.com"
+                        required>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-row">
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            TELEFONE
+                        </label>
+
+                        <input
+                        type="tel"
+                        id="phone"
+                        placeholder="(00) 00000-0000">
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="subject">
+                            ASSUNTO
+                        </label>
+
+                        <select id="subject" required>
+
+                            <option value="">
+                                Selecione
+                            </option>
+
+                            <option>
+                                Dúvida sobre produto
+                            </option>
+
+                            <option>
+                                Pedido
+                            </option>
+
+                            <option>
+                                Troca ou devolução
+                            </option>
+
+                            <option>
+                                Pagamento
+                            </option>
+
+                            <option>
+                                Entrega
+                            </option>
+
+                            <option>
+                                Outro assunto
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">
+                        MENSAGEM
+                    </label>
+
+                    <textarea
+                    id="message"
+                    placeholder="Escreva sua mensagem..."
+                    required></textarea>
+
+                </div>
+
+
+                <button
+                type="submit"
+                class="submit-button">
+
+                    ENVIAR MENSAGEM
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+
+                <div
+                class="form-message"
+                id="formMessage">
+
+                    ✓ Mensagem enviada com sucesso!
+                    Em breve nossa equipe entrará em contato.
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FAQ
+========================================================= -->
+
+<section class="faq-section">
+
+    <div class="faq-heading">
+
+        <div class="eyebrow">
+            DÚVIDAS FREQUENTES
+        </div>
+
+        <h2>
+            Antes de falar conosco
+        </h2>
+
+    </div>
+
+
+    <div class="faq-container">
+
+
+        <!-- FAQ 1 -->
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+
+                Como acompanho meu pedido?
+
+                <i class="fa-solid fa-plus"></i>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Após a confirmação do pagamento,
+                    você receberá as informações de
+                    acompanhamento no e-mail cadastrado.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FAQ 2 -->
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+
+                Posso trocar um produto?
+
+                <i class="fa-solid fa-plus"></i>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Sim. Caso precise realizar uma troca
+                    ou devolução, entre em contato com nossa
+                    equipe para receber todas as orientações.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FAQ 3 -->
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+
+                Quais são as formas de pagamento?
+
+                <i class="fa-solid fa-plus"></i>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Trabalhamos com diferentes formas de
+                    pagamento. As opções disponíveis serão
+                    apresentadas durante a finalização da compra.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FAQ 4 -->
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+
+                Vocês possuem loja física?
+
+                <i class="fa-solid fa-plus"></i>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Sim. Nossa loja está localizada em
+                    Icaraí, Niterói. Consulte nossos canais
+                    de atendimento para confirmar horários
+                    e disponibilidade.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- FAQ 5 -->
+
+        <div class="faq-item">
+
+            <button class="faq-question">
+
+                Como saber qual tamanho comprar?
+
+                <i class="fa-solid fa-plus"></i>
+
+            </button>
+
+            <div class="faq-answer">
+
+                <p>
+                    Cada produto possui informações de
+                    tamanho. Caso ainda tenha dúvidas,
+                    nossa equipe pode ajudar você a escolher
+                    o tamanho mais adequado.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer>
+
+    <div class="footer-main">
+
+
+        <div>
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-mark">
+                    V
+                </div>
+
+                <div class="logo-text">
+
+                    <strong>
+                        VELLURE
+                    </strong>
+
+                    <span>
+                        CALÇADOS
+                    </span>
+
+                </div>
+
+            </a>
+
+
+            <p class="footer-description">
+                Elegância, conforto e personalidade
+                em cada passo.
+            </p>
+
+
+            <div class="socials">
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>
+                VELLURE
+            </h4>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="sapatos.html">
+                Calçados
+            </a>
+
+            <a href="categorias.html">
+                Categorias
+            </a>
+
+            <a href="contato.html">
+                Contato
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>
+                CATEGORIAS
+            </h4>
+
+            <a href="sapatos.html?categoria=feminino">
+                Feminino
+            </a>
+
+            <a href="sapatos.html?categoria=masculino">
+                Masculino
+            </a>
+
+            <a href="sapatos.html?categoria=social">
+                Social
+            </a>
+
+            <a href="sapatos.html?categoria=casual">
+                Casual
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>
+                ATENDIMENTO
+            </h4>
+
+            <p>
+                (21) 99999-9999
+            </p>
+
+            <p>
+                contato@vellure.com.br
+            </p>
+
+            <p>
+                Seg — Sáb: 9h às 19h
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Vellure Calçados. Todos os direitos reservados.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script>
+
+/* =========================================================
+   FORMULÁRIO
+========================================================= */
+
+const contactForm =
+    document.getElementById("contactForm");
+
+const formMessage =
+    document.getElementById("formMessage");
+
+contactForm.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    formMessage.classList.add("show");
+
+    contactForm.reset();
+
+    setTimeout(() => {
+
+        formMessage.classList.remove("show");
+
+    }, 6000);
+
+});
+
+
+/* =========================================================
+   FAQ
+========================================================= */
+
+const faqItems =
+    document.querySelectorAll(".faq-item");
+
+faqItems.forEach(item => {
+
+    const question =
+        item.querySelector(".faq-question");
+
+    const answer =
+        item.querySelector(".faq-answer");
+
+
+    question.addEventListener("click", () => {
+
+        const isOpen =
+            item.classList.contains("open");
+
+
+        faqItems.forEach(otherItem => {
+
+            otherItem.classList.remove("open");
+
+            otherItem.querySelector(
+                ".faq-answer"
+            ).style.maxHeight = null;
+
+        });
+
+
+        if (!isOpen) {
+
+            item.classList.add("open");
+
+            answer.style.maxHeight =
+                answer.scrollHeight + "px";
+
+        }
+
+    });
+
+});
+
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+const mobileMenu =
+    document.getElementById("mobileMenu");
+
+mobileMenu.addEventListener("click", () => {
+
+    const nav =
+        document.querySelector("nav");
+
+    if (nav.style.display === "flex") {
+
+        nav.style.display = "none";
+
+    } else {
+
+        nav.style.display = "flex";
+
+        nav.style.position = "absolute";
+
+        nav.style.top = "72px";
+
+        nav.style.left = "0";
+
+        nav.style.right = "0";
+
+        nav.style.background = "white";
+
+        nav.style.padding = "25px";
+
+        nav.style.flexDirection = "column";
+
+        nav.style.gap = "20px";
+
+        nav.style.borderBottom =
+            "1px solid #eee";
+
+    }
+
+});
+
+
+/* =========================================================
+   BOTÃO DE BUSCA
+========================================================= */
+
+document
+    .getElementById("searchButton")
+    .addEventListener("click", () => {
+
+        window.location.href =
+            "calçados.html";
+
+    });
+
+</script>
+
+</body>
+</html>

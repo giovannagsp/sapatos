@@ -1,0 +1,1485 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vellure — Categorias</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+<style>
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #181818;
+    --white: #ffffff;
+    --cream: #f5f1ec;
+    --brown: #9c5b46;
+    --brown-dark: #774434;
+    --gray: #777;
+    --light: #eeeeee;
+    --serif: "Playfair Display", serif;
+    --sans: "DM Sans", sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: white;
+    color: var(--black);
+    font-family: var(--sans);
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+header {
+    height: 82px;
+    padding: 0 7%;
+    border-bottom: 1px solid #eeeeee;
+    background: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.logo-mark {
+    width: 39px;
+    height: 39px;
+
+    border: 1px solid var(--black);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: var(--serif);
+    font-size: 23px;
+}
+
+.logo-text strong {
+    display: block;
+    font-size: 16px;
+    letter-spacing: 3px;
+}
+
+.logo-text span {
+    display: block;
+    color: #999;
+    font-size: 7px;
+    letter-spacing: 3px;
+    margin-top: 2px;
+}
+
+nav {
+    display: flex;
+    gap: 36px;
+}
+
+nav a {
+    position: relative;
+
+    padding: 10px 0;
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+nav a::after {
+    content: "";
+
+    position: absolute;
+    bottom: 2px;
+    left: 0;
+
+    width: 0;
+    height: 2px;
+
+    background: var(--brown);
+
+    transition: .3s;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+}
+
+.header-actions button {
+    border: 0;
+    background: none;
+
+    font-size: 16px;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+
+/* =========================================================
+   BREADCRUMB
+========================================================= */
+
+.breadcrumb {
+    padding: 19px 8%;
+
+    border-bottom: 1px solid #eeeeee;
+
+    color: #999;
+    font-size: 10px;
+}
+
+.breadcrumb a {
+    color: var(--black);
+    font-weight: 600;
+}
+
+.breadcrumb span {
+    margin: 0 10px;
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+    min-height: 390px;
+
+    background: var(--cream);
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.hero-content {
+    padding: 65px 10%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.eyebrow {
+    color: var(--brown);
+
+    font-size: 10px;
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-family: var(--serif);
+
+    font-size: clamp(50px, 6vw, 75px);
+
+    font-weight: 500;
+
+    line-height: .98;
+
+    margin-bottom: 23px;
+}
+
+.hero h1 em {
+    color: var(--brown);
+}
+
+.hero p {
+    max-width: 450px;
+
+    color: #777;
+
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.hero-image {
+    overflow: hidden;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition: transform .7s ease;
+}
+
+.hero-image:hover img {
+    transform: scale(1.03);
+}
+
+
+/* =========================================================
+   CATEGORIAS
+========================================================= */
+
+.categories {
+    padding: 80px 8% 110px;
+}
+
+.section-heading {
+    text-align: center;
+
+    margin-bottom: 48px;
+}
+
+.section-heading .eyebrow {
+    margin-bottom: 12px;
+}
+
+.section-heading h2 {
+    font-family: var(--serif);
+
+    font-size: 40px;
+
+    font-weight: 500;
+
+    margin-bottom: 9px;
+}
+
+.section-heading p {
+    color: #999;
+
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   GRID PRINCIPAL
+========================================================= */
+
+.category-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 18px;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.category-card {
+    height: 450px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background: #eee;
+
+    cursor: pointer;
+}
+
+.category-card.large {
+    grid-row: span 2;
+    height: 918px;
+}
+
+.category-card img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    display: block;
+
+    transition:
+        transform .7s ease,
+        filter .5s ease;
+}
+
+.category-card:hover img {
+    transform: scale(1.05);
+
+    filter: brightness(.76);
+}
+
+
+/* =========================================================
+   OVERLAY
+========================================================= */
+
+.category-overlay {
+    position: absolute;
+
+    inset: 0;
+
+    padding: 30px;
+
+    background:
+        linear-gradient(
+            to top,
+            rgba(0,0,0,.72),
+            rgba(0,0,0,0) 65%
+        );
+
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.category-number {
+    font-size: 9px;
+
+    letter-spacing: 2px;
+
+    opacity: .75;
+
+    margin-bottom: 7px;
+}
+
+.category-overlay h3 {
+    font-family: var(--serif);
+
+    font-size: 32px;
+
+    font-weight: 500;
+
+    margin-bottom: 5px;
+}
+
+.category-overlay p {
+    color: rgba(255,255,255,.78);
+
+    font-size: 10px;
+
+    line-height: 1.5;
+
+    max-width: 280px;
+
+    margin-bottom: 18px;
+}
+
+.category-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: fit-content;
+
+    padding-bottom: 6px;
+
+    border-bottom: 1px solid rgba(255,255,255,.7);
+
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    transition: .3s;
+}
+
+.category-card:hover .category-link {
+    gap: 17px;
+}
+
+
+/* =========================================================
+   MINI CATEGORIAS
+========================================================= */
+
+.mini-categories {
+    margin-top: 80px;
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #ddd;
+}
+
+.mini-category {
+    padding: 27px 20px;
+
+    border-right: 1px solid #ddd;
+
+    text-align: center;
+
+    transition: .3s;
+}
+
+.mini-category:last-child {
+    border-right: 0;
+}
+
+.mini-category:hover {
+    background: var(--cream);
+}
+
+.mini-category i {
+    color: var(--brown);
+
+    font-size: 18px;
+
+    margin-bottom: 10px;
+}
+
+.mini-category h4 {
+    font-family: var(--serif);
+
+    font-size: 18px;
+
+    font-weight: 500;
+
+    margin-bottom: 5px;
+}
+
+.mini-category span {
+    color: #999;
+
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   CTA
+========================================================= */
+
+.cta {
+    margin-top: 80px;
+
+    min-height: 330px;
+
+    background: var(--black);
+
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 50px 20px;
+}
+
+.cta-content {
+    max-width: 620px;
+}
+
+.cta .eyebrow {
+    color: #c18a76;
+}
+
+.cta h2 {
+    font-family: var(--serif);
+
+    font-size: 42px;
+
+    font-weight: 500;
+
+    margin-bottom: 13px;
+}
+
+.cta p {
+    color: #999;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+
+    margin-bottom: 25px;
+}
+
+.cta-button {
+    display: inline-flex;
+
+    align-items: center;
+    gap: 12px;
+
+    padding: 14px 23px;
+
+    background: white;
+    color: var(--black);
+
+    border: 1px solid white;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    transition: .3s;
+}
+
+.cta-button:hover {
+    background: var(--brown);
+    color: white;
+    border-color: var(--brown);
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+footer {
+    background: #171717;
+
+    color: white;
+}
+
+.footer-main {
+    padding: 65px 8%;
+
+    display: grid;
+
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+
+    gap: 50px;
+}
+
+.footer-main .logo-mark {
+    border-color: white;
+}
+
+.footer-description {
+    max-width: 240px;
+
+    color: #888;
+
+    font-size: 11px;
+
+    line-height: 1.7;
+
+    margin: 20px 0;
+}
+
+.socials {
+    display: flex;
+    gap: 8px;
+}
+
+.socials a {
+    width: 34px;
+    height: 34px;
+
+    border: 1px solid #444;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 11px;
+
+    transition: .25s;
+}
+
+.socials a:hover {
+    background: white;
+    color: black;
+}
+
+.footer-column {
+    display: flex;
+    flex-direction: column;
+
+    gap: 11px;
+}
+
+.footer-column h4 {
+    font-size: 10px;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 7px;
+}
+
+.footer-column a,
+.footer-column p {
+    color: #888;
+
+    font-size: 10px;
+}
+
+.footer-column a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    padding: 20px 8%;
+
+    border-top: 1px solid #292929;
+
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #666;
+
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   RESPONSIVO
+========================================================= */
+
+@media (max-width: 900px) {
+
+    nav {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: block;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image {
+        height: 420px;
+    }
+
+    .category-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .category-card.large {
+        grid-row: span 1;
+        height: 500px;
+    }
+
+    .mini-categories {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .mini-category:nth-child(2) {
+        border-right: 0;
+    }
+
+    .mini-category:nth-child(-n+2) {
+        border-bottom: 1px solid #ddd;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    header {
+        height: 72px;
+        padding: 0 6%;
+    }
+
+    .logo-text strong {
+        font-size: 14px;
+    }
+
+    .hero-content {
+        padding: 55px 7%;
+    }
+
+    .hero h1 {
+        font-size: 50px;
+    }
+
+    .hero-image {
+        height: 330px;
+    }
+
+    .categories {
+        padding: 60px 6% 80px;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card,
+    .category-card.large {
+        height: 430px;
+    }
+
+    .mini-categories {
+        grid-template-columns: 1fr;
+    }
+
+    .mini-category,
+    .mini-category:nth-child(2) {
+        border-right: 0;
+        border-bottom: 1px solid #ddd;
+    }
+
+    .mini-category:last-child {
+        border-bottom: 0;
+    }
+
+    .cta h2 {
+        font-size: 34px;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+
+<header>
+
+    <a href="index.html" class="logo">
+
+        <div class="logo-mark">
+            V
+        </div>
+
+        <div class="logo-text">
+
+            <strong>
+                VELLURE
+            </strong>
+
+            <span>
+                CALÇADOS
+            </span>
+
+        </div>
+
+    </a>
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="calçados.html">
+            Calçados
+        </a>
+
+        <a href="categorias.html" class="active">
+            Categorias
+        </a>
+
+        <a href="contato.html">
+            Contato
+        </a>
+
+    </nav>
+
+
+    <div class="header-actions">
+
+        <button id="searchButton">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <button>
+            <i class="fa-regular fa-user"></i>
+        </button>
+
+        <button>
+            <i class="fa-solid fa-bag-shopping"></i>
+        </button>
+
+        <button class="mobile-menu" id="mobileMenu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </div>
+
+</header>
+
+
+<!-- =========================================================
+     BREADCRUMB
+========================================================= -->
+
+<div class="breadcrumb">
+
+    <a href="index.html">
+        Home
+    </a>
+
+    <span>
+        /
+    </span>
+
+    Categorias
+
+</div>
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            EXPLORE A VELLURE
+        </div>
+
+        <h1>
+            Encontre seu
+            <em>estilo.</em>
+        </h1>
+
+        <p>
+            Dos clássicos indispensáveis aos modelos
+            contemporâneos, descubra as categorias
+            que fazem parte do universo Vellure.
+        </p>
+
+    </div>
+
+
+    <div class="hero-image">
+
+        <img
+        src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1400&q=90"
+        alt="Sapatos Vellure">
+
+    </div>
+
+</section>
+
+
+<!-- =========================================================
+     CATEGORIAS
+========================================================= -->
+
+<main class="categories">
+
+
+    <div class="section-heading">
+
+        <div class="eyebrow">
+            NOSSO UNIVERSO
+        </div>
+
+        <h2>
+            Categorias
+        </h2>
+
+        <p>
+            Escolha uma categoria e encontre o par ideal para você.
+        </p>
+
+    </div>
+
+
+    <!-- =====================================================
+         GRID
+    ====================================================== -->
+
+    <div class="category-grid">
+
+
+        <!-- FEMININO -->
+
+        <a
+        href="sapatos.html?categoria=feminino"
+        class="category-card large">
+
+            <img
+            src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1100&q=90"
+            alt="Sapatos femininos">
+
+            <div class="category-overlay">
+
+                <span class="category-number">
+                    01 — FEMININO
+                </span>
+
+                <h3>
+                    Feminino
+                </h3>
+
+                <p>
+                    Saltos, sapatilhas, mocassins e
+                    modelos pensados para cada ocasião.
+                </p>
+
+                <span class="category-link">
+                    VER COLEÇÃO
+                    <i class="fa-solid fa-arrow-right"></i>
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <!-- MASCULINO -->
+
+        <a
+        href="sapatos.html?categoria=masculino"
+        class="category-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1533867617858-e7b97e060509?auto=format&fit=crop&w=1000&q=90"
+            alt="Sapatos masculinos">
+
+            <div class="category-overlay">
+
+                <span class="category-number">
+                    02 — MASCULINO
+                </span>
+
+                <h3>
+                    Masculino
+                </h3>
+
+                <p>
+                    Oxford, mocassins, sociais e
+                    modelos para todos os momentos.
+                </p>
+
+                <span class="category-link">
+                    VER COLEÇÃO
+                    <i class="fa-solid fa-arrow-right"></i>
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <!-- SOCIAL -->
+
+        <a
+        href="sapatos.html?categoria=social"
+        class="category-card">
+
+            <img
+            src="img/sapatosocial.jpg"
+            alt="Sapatos sociais">
+
+            <div class="category-overlay">
+
+                <span class="category-number">
+                    03 — SOCIAL
+                </span>
+
+                <h3>
+                    Social
+                </h3>
+
+                <p>
+                    Elegância atemporal para ocasiões
+                    que pedem algo especial.
+                </p>
+
+                <span class="category-link">
+                    VER COLEÇÃO
+                    <i class="fa-solid fa-arrow-right"></i>
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <!-- CASUAL -->
+
+        <a
+        href="sapatos.html?categoria=casual"
+        class="category-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=90"
+            alt="Sapatos casuais">
+
+            <div class="category-overlay">
+
+                <span class="category-number">
+                    04 — CASUAL
+                </span>
+
+                <h3>
+                    Casual
+                </h3>
+
+                <p>
+                    Conforto e personalidade para
+                    acompanhar sua rotina.
+                </p>
+
+                <span class="category-link">
+                    VER COLEÇÃO
+                    <i class="fa-solid fa-arrow-right"></i>
+                </span>
+
+            </div>
+
+        </a>
+
+
+        <!-- TÊNIS -->
+
+        <a
+        href="sapatos.html?categoria=tenis"
+        class="category-card">
+
+            <img
+            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1000&q=90"
+            alt="Tênis">
+
+            <div class="category-overlay">
+
+                <span class="category-number">
+                    05 — TÊNIS
+                </span>
+
+                <h3>
+                    Tênis
+                </h3>
+
+                <p>
+                    Modelos contemporâneos para
+                    uma rotina em movimento.
+                </p>
+
+                <span class="category-link">
+                    VER COLEÇÃO
+                    <i class="fa-solid fa-arrow-right"></i>
+                </span>
+
+            </div>
+
+        </a>
+
+
+    </div>
+
+
+    <!-- =====================================================
+         MINI CATEGORIAS
+    ====================================================== -->
+
+    <div class="mini-categories">
+
+
+        <a
+        href="sapatos.html?categoria=novidades"
+        class="mini-category">
+
+            <i class="fa-regular fa-star"></i>
+
+            <h4>
+                Novidades
+            </h4>
+
+            <span>
+                Descubra os lançamentos
+            </span>
+
+        </a>
+
+
+        <a
+        href="sapatos.html?categoria=promocao"
+        class="mini-category">
+
+            <i class="fa-solid fa-tag"></i>
+
+            <h4>
+                Sale
+            </h4>
+
+            <span>
+                Seleção com preços especiais
+            </span>
+
+        </a>
+
+
+        <a
+        href="sapatos.html?categoria=mais-vendidos"
+        class="mini-category">
+
+            <i class="fa-solid fa-heart"></i>
+
+            <h4>
+                Mais vendidos
+            </h4>
+
+            <span>
+                Os favoritos das clientes
+            </span>
+
+        </a>
+
+
+        <a
+        href="sapatos.html?categoria=exclusivos"
+        class="mini-category">
+
+            <i class="fa-solid fa-gem"></i>
+
+            <h4>
+                Exclusivos
+            </h4>
+
+            <span>
+                Peças selecionadas
+            </span>
+
+        </a>
+
+
+    </div>
+
+
+    <!-- =====================================================
+         CTA
+    ====================================================== -->
+
+    <section class="cta">
+
+        <div class="cta-content">
+
+            <div class="eyebrow">
+                VELLURE ESSENTIALS
+            </div>
+
+            <h2>
+                Um bom sapato muda tudo.
+            </h2>
+
+            <p>
+                Explore nossa coleção completa e encontre
+                aquele modelo que combina perfeitamente
+                com você.
+            </p>
+
+            <a
+            href="sapatos.html"
+            class="cta-button">
+
+                EXPLORAR TODOS OS SAPATOS
+
+                <i class="fa-solid fa-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </section>
+
+
+</main>
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer id="footer">
+
+    <div class="footer-main">
+
+
+        <div>
+
+            <a href="index.html" class="logo">
+
+                <div class="logo-mark">
+                    V
+                </div>
+
+                <div class="logo-text">
+
+                    <strong>
+                        VELLURE
+                    </strong>
+
+                    <span>
+                        CALÇADOS
+                    </span>
+
+                </div>
+
+            </a>
+
+
+            <p class="footer-description">
+
+                Elegância, conforto e personalidade
+                em cada passo.
+
+            </p>
+
+
+            <div class="socials">
+
+                <a href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+                <a href="#">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>
+                VELLURE
+            </h4>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="calçados.html">
+                Calçados
+            </a>
+
+            <a href="categorias.html">
+                Categorias
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>
+                CATEGORIAS
+            </h4>
+
+            <a href="sapatos.html?categoria=feminino">
+                Feminino
+            </a>
+
+            <a href="sapatos.html?categoria=masculino">
+                Masculino
+            </a>
+
+            <a href="sapatos.html?categoria=social">
+                Social
+            </a>
+
+            <a href="sapatos.html?categoria=casual">
+                Casual
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>
+                ATENDIMENTO
+            </h4>
+
+            <p>
+                (21) 99999-9999
+            </p>
+
+            <p>
+                contato@vellure.com.br
+            </p>
+
+            <p>
+                Seg — Sáb: 9h às 19h
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Vellure Calçados. Todos os direitos reservados.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script>
+
+/* =========================================================
+   LINKS DAS CATEGORIAS
+========================================================= */
+
+document.querySelectorAll(".category-card").forEach(card => {
+
+    card.addEventListener("click", function() {
+
+        const link = this.getAttribute("href");
+
+        if (link) {
+            window.location.href = link;
+        }
+
+    });
+
+});
+
+
+/* =========================================================
+   MOBILE MENU
+========================================================= */
+
+const mobileMenu =
+    document.getElementById("mobileMenu");
+
+mobileMenu.addEventListener("click", () => {
+
+    const nav =
+        document.querySelector("nav");
+
+    if (nav.style.display === "flex") {
+
+        nav.style.display = "none";
+
+    } else {
+
+        nav.style.display = "flex";
+
+        nav.style.position = "absolute";
+        nav.style.top = "72px";
+        nav.style.left = "0";
+        nav.style.right = "0";
+
+        nav.style.background = "white";
+
+        nav.style.padding = "25px";
+
+        nav.style.flexDirection = "column";
+
+        nav.style.gap = "20px";
+
+        nav.style.borderBottom =
+            "1px solid #eee";
+
+    }
+
+});
+
+
+/* =========================================================
+   SCROLL SUAVE
+========================================================= */
+
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+
+    link.addEventListener("click", function(event) {
+
+        const target =
+            document.querySelector(
+                this.getAttribute("href")
+            );
+
+        if (target) {
+
+            event.preventDefault();
+
+            target.scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

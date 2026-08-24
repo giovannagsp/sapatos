@@ -1,0 +1,2519 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Vellure | Calçados</title>
+
+    <!-- FONTES -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- ÍCONES -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+    <style>
+
+        /* =====================================================
+           CONFIGURAÇÕES GERAIS
+        ===================================================== */
+
+        :root {
+            --black: #171717;
+            --dark: #222222;
+            --cream: #f8f5f0;
+            --white: #ffffff;
+            --gray: #777777;
+            --light-gray: #eeeeee;
+            --accent: #b45f45;
+            --accent-dark: #8e4936;
+
+            --serif: "Playfair Display", serif;
+            --sans: "DM Sans", sans-serif;
+        }
+
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+            font-family: var(--sans);
+            color: var(--black);
+            background: var(--white);
+        }
+
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+
+        button {
+            border: none;
+            background: none;
+            font-family: inherit;
+            cursor: pointer;
+        }
+
+
+        /* =====================================================
+           HEADER
+        ===================================================== */
+
+        .header {
+            height: 82px;
+            padding: 0 7%;
+
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+
+            background: white;
+
+            border-bottom: 1px solid #eeeeee;
+
+            position: sticky;
+            top: 0;
+
+            z-index: 1000;
+        }
+
+
+        /* LOGO */
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+
+        .logo-symbol {
+            width: 40px;
+            height: 40px;
+
+            border: 1px solid var(--black);
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-family: var(--serif);
+            font-size: 24px;
+        }
+
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+
+        .logo-text strong {
+            font-size: 16px;
+            letter-spacing: 3px;
+        }
+
+
+        .logo-text small {
+            font-size: 7px;
+            letter-spacing: 3px;
+            color: var(--gray);
+        }
+
+
+        /* MENU */
+
+        .nav {
+            display: flex;
+            gap: 38px;
+        }
+
+
+        .nav a {
+            font-size: 13px;
+            font-weight: 600;
+
+            position: relative;
+
+            padding: 8px 0;
+        }
+
+
+        .nav a::after {
+            content: "";
+
+            position: absolute;
+
+            left: 0;
+            bottom: 0;
+
+            width: 0;
+            height: 2px;
+
+            background: var(--accent);
+
+            transition: .3s;
+        }
+
+
+        .nav a:hover::after,
+        .nav a.active::after {
+            width: 100%;
+        }
+
+
+        /* ÍCONES */
+
+        .header-icons {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+
+        .header-icons button {
+            font-size: 17px;
+            position: relative;
+        }
+
+
+        .cart-count {
+            position: absolute;
+
+            top: -8px;
+            right: -10px;
+
+            width: 16px;
+            height: 16px;
+
+            border-radius: 50%;
+
+            background: var(--accent);
+
+            color: white;
+
+            font-size: 9px;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+
+        .menu-btn {
+            display: none;
+        }
+
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .hero {
+            min-height: 650px;
+
+            display: grid;
+            grid-template-columns: 45% 55%;
+
+            background: var(--cream);
+        }
+
+
+        .hero-content {
+            padding: 100px 8% 100px 14%;
+
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+
+        .eyebrow {
+            color: var(--accent);
+
+            font-size: 11px;
+
+            font-weight: 700;
+
+            letter-spacing: 3px;
+
+            margin-bottom: 20px;
+        }
+
+
+        .hero h1 {
+            font-family: var(--serif);
+
+            font-size: clamp(48px, 5vw, 76px);
+
+            line-height: 1.05;
+
+            font-weight: 600;
+
+            margin-bottom: 25px;
+        }
+
+
+        .hero h1 span {
+            display: block;
+
+            color: var(--accent);
+
+            font-style: italic;
+        }
+
+
+        .hero-description {
+            max-width: 470px;
+
+            color: #666666;
+
+            line-height: 1.8;
+
+            font-size: 15px;
+
+            margin-bottom: 35px;
+        }
+
+
+        /* BOTÕES */
+
+        .hero-buttons {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+
+        .btn-primary {
+            padding: 16px 24px;
+
+            background: var(--black);
+
+            color: white;
+
+            font-size: 12px;
+
+            font-weight: 700;
+
+            display: inline-flex;
+            align-items: center;
+
+            gap: 15px;
+
+            transition: .3s;
+        }
+
+
+        .btn-primary:hover {
+            background: var(--accent);
+
+            transform: translateY(-2px);
+        }
+
+
+        .btn-secondary {
+            font-size: 12px;
+
+            font-weight: 700;
+
+            border-bottom: 1px solid var(--black);
+
+            padding-bottom: 5px;
+        }
+
+
+        /* IMAGEM */
+
+        .hero-image {
+            position: relative;
+
+            overflow: hidden;
+        }
+
+
+        .hero-image img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            display: block;
+
+            filter: saturate(.9);
+
+            transition: transform .7s;
+        }
+
+
+        .hero-image:hover img {
+            transform: scale(1.03);
+        }
+
+
+        /* CÍRCULO DE DESCONTO */
+
+        .discount {
+            position: absolute;
+
+            z-index: 5;
+
+            top: 50px;
+            left: 50px;
+
+            width: 105px;
+            height: 105px;
+
+            border-radius: 50%;
+
+            background: var(--accent);
+
+            color: white;
+
+            display: flex;
+            flex-direction: column;
+
+            justify-content: center;
+            align-items: center;
+
+            transform: rotate(-12deg);
+        }
+
+
+        .discount strong {
+            font-family: var(--serif);
+
+            font-size: 32px;
+        }
+
+
+        .discount span {
+            font-size: 11px;
+
+            letter-spacing: 2px;
+        }
+
+
+
+        /* =====================================================
+           SEÇÕES
+        ===================================================== */
+
+        .section {
+            padding: 100px 8%;
+        }
+
+
+        .section-title {
+            display: flex;
+
+            align-items: flex-end;
+
+            justify-content: space-between;
+
+            margin-bottom: 45px;
+        }
+
+
+        .section-title h2 {
+            font-family: var(--serif);
+
+            font-size: 42px;
+
+            font-weight: 600;
+        }
+
+
+        .section-link {
+            font-size: 12px;
+
+            font-weight: 700;
+        }
+
+
+        .section-link i {
+            margin-left: 8px;
+
+            transition: .3s;
+        }
+
+
+        .section-link:hover i {
+            transform: translateX(5px);
+        }
+
+
+
+        /* =====================================================
+           CATEGORIAS
+        ===================================================== */
+
+        .categories {
+            background: white;
+        }
+
+
+        .category-grid {
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 18px;
+        }
+
+
+        .category-card {
+            background: var(--cream);
+
+            padding: 35px 25px;
+
+            min-height: 190px;
+
+            transition: .3s;
+        }
+
+
+        .category-card:hover {
+            background: var(--black);
+
+            color: white;
+
+            transform: translateY(-5px);
+        }
+
+
+        .category-icon {
+            color: var(--accent);
+
+            font-size: 25px;
+
+            margin-bottom: 25px;
+        }
+
+
+        .category-card h3 {
+            font-family: var(--serif);
+
+            font-size: 22px;
+
+            margin-bottom: 10px;
+        }
+
+
+        .category-card p {
+            color: #777777;
+
+            font-size: 12px;
+
+            line-height: 1.6;
+        }
+
+
+        .category-card:hover p {
+            color: #cccccc;
+        }
+
+
+
+        /* =====================================================
+           PRODUTOS
+        ===================================================== */
+
+        .featured {
+            background: #fafafa;
+        }
+
+
+        .products-grid {
+            display: grid;
+
+            grid-template-columns: repeat(4, 1fr);
+
+            gap: 22px;
+        }
+
+
+        .product-card {
+            background: white;
+
+            transition: .3s;
+        }
+
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+
+        .product-image {
+            height: 310px;
+
+            position: relative;
+
+            overflow: hidden;
+
+            background: #f2f2f2;
+        }
+
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            transition: .5s;
+        }
+
+
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+
+
+        .tag {
+            position: absolute;
+
+            z-index: 3;
+
+            top: 15px;
+            left: 15px;
+
+            background: var(--black);
+
+            color: white;
+
+            padding: 6px 10px;
+
+            font-size: 9px;
+
+            font-weight: 700;
+
+            letter-spacing: 1px;
+        }
+
+
+        .tag.sale {
+            background: var(--accent);
+        }
+
+
+        .favorite {
+            position: absolute;
+
+            z-index: 5;
+
+            right: 15px;
+            top: 15px;
+
+            width: 34px;
+            height: 34px;
+
+            background: white;
+
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 14px;
+
+            transition: .3s;
+        }
+
+
+        .favorite:hover {
+            color: var(--accent);
+        }
+
+
+        .product-info {
+            padding: 20px 5px;
+        }
+
+
+        .product-category {
+            color: #999999;
+
+            font-size: 10px;
+
+            text-transform: uppercase;
+
+            letter-spacing: 1.5px;
+
+            margin-bottom: 7px;
+        }
+
+
+        .product-info h3 {
+            font-family: var(--serif);
+
+            font-size: 21px;
+
+            margin-bottom: 18px;
+        }
+
+
+        .product-bottom {
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+        }
+
+
+        .product-price {
+            font-size: 14px;
+
+            font-weight: 700;
+        }
+
+
+        .price-box {
+            display: flex;
+
+            flex-direction: column;
+        }
+
+
+        .old-price {
+            color: #aaaaaa;
+
+            text-decoration: line-through;
+
+            font-size: 10px;
+        }
+
+
+        .add-cart {
+            width: 38px;
+            height: 38px;
+
+            background: var(--black);
+
+            color: white;
+
+            transition: .3s;
+        }
+
+
+        .add-cart:hover {
+            background: var(--accent);
+        }
+
+
+
+        /* =====================================================
+           PROMOÇÃO
+        ===================================================== */
+
+        .promo {
+            margin: 100px 8%;
+
+            min-height: 360px;
+
+            background: var(--black);
+
+            color: white;
+
+            padding: 70px 9%;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+
+            overflow: hidden;
+        }
+
+
+        .promo h2 {
+            font-family: var(--serif);
+
+            font-size: 48px;
+
+            line-height: 1.1;
+
+            margin-bottom: 20px;
+        }
+
+
+        .promo h2 span {
+            display: block;
+
+            color: #d8957d;
+
+            font-style: italic;
+        }
+
+
+        .promo-description {
+            color: #bbbbbb;
+
+            font-size: 14px;
+
+            line-height: 1.7;
+
+            max-width: 470px;
+
+            margin-bottom: 30px;
+        }
+
+
+        .promo-description strong {
+            color: white;
+        }
+
+
+        .promo-button {
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 15px;
+
+            background: white;
+
+            color: var(--black);
+
+            padding: 15px 22px;
+
+            font-size: 11px;
+
+            font-weight: 700;
+
+            transition: .3s;
+        }
+
+
+        .promo-button:hover {
+            background: var(--accent);
+
+            color: white;
+        }
+
+
+        .promo-number {
+            font-family: var(--serif);
+
+            font-size: 170px;
+
+            color: #333333;
+
+            font-weight: 700;
+
+            line-height: 1;
+        }
+
+
+        .promo-number span {
+            font-size: 80px;
+        }
+
+
+
+        /* =====================================================
+           BENEFÍCIOS
+        ===================================================== */
+
+        .benefits {
+            padding: 0 8% 100px;
+
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 50px;
+        }
+
+
+        .benefit {
+            display: flex;
+
+            align-items: center;
+
+            gap: 20px;
+        }
+
+
+        .benefit > i {
+            color: var(--accent);
+
+            font-size: 25px;
+        }
+
+
+        .benefit h3 {
+            font-size: 14px;
+
+            margin-bottom: 6px;
+        }
+
+
+        .benefit p {
+            color: #888888;
+
+            font-size: 11px;
+        }
+
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        footer {
+            background: #161616;
+
+            color: white;
+        }
+
+
+        .footer-main {
+            padding: 70px 8%;
+
+            display: grid;
+
+            grid-template-columns: 2fr 1fr 1fr 1.5fr;
+
+            gap: 60px;
+        }
+
+
+        .footer-brand-description {
+            color: #999999;
+
+            font-size: 12px;
+
+            line-height: 1.7;
+
+            margin: 20px 0;
+
+            max-width: 240px;
+        }
+
+
+        .footer-logo .logo-symbol {
+            border-color: white;
+        }
+
+
+        .socials {
+            display: flex;
+
+            gap: 10px;
+        }
+
+
+        .socials a {
+            width: 35px;
+            height: 35px;
+
+            border: 1px solid #444444;
+
+            border-radius: 50%;
+
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            font-size: 12px;
+
+            transition: .3s;
+        }
+
+
+        .socials a:hover {
+            background: var(--accent);
+
+            border-color: var(--accent);
+        }
+
+
+        .footer-column {
+            display: flex;
+
+            flex-direction: column;
+
+            gap: 12px;
+        }
+
+
+        .footer-column h4 {
+            font-size: 12px;
+
+            text-transform: uppercase;
+
+            letter-spacing: 2px;
+
+            margin-bottom: 8px;
+        }
+
+
+        .footer-column a,
+        .footer-column p {
+            color: #999999;
+
+            font-size: 11px;
+        }
+
+
+        .footer-column a:hover {
+            color: white;
+        }
+
+
+        .footer-bottom {
+            border-top: 1px solid #292929;
+
+            padding: 20px 8%;
+
+            text-align: center;
+        }
+
+
+        .footer-bottom p {
+            color: #666666;
+
+            font-size: 10px;
+        }
+
+
+
+        /* =====================================================
+           JANELA DE PESQUISA
+        ===================================================== */
+
+        .search-overlay {
+            position: fixed;
+
+            inset: 0;
+
+            background: rgba(0,0,0,.75);
+
+            z-index: 3000;
+
+            display: none;
+
+            align-items: center;
+            justify-content: center;
+        }
+
+
+        .search-overlay.show {
+            display: flex;
+        }
+
+
+        .search-box {
+            width: min(600px, 90%);
+
+            background: white;
+
+            padding: 45px;
+
+            position: relative;
+        }
+
+
+        .search-box p {
+            font-family: var(--serif);
+
+            font-size: 25px;
+
+            margin-bottom: 25px;
+        }
+
+
+        .close-search {
+            position: absolute;
+
+            top: 20px;
+            right: 20px;
+
+            font-size: 18px;
+        }
+
+
+        .search-input {
+            display: flex;
+
+            border-bottom: 1px solid var(--black);
+        }
+
+
+        .search-input input {
+            flex: 1;
+
+            border: none;
+
+            outline: none;
+
+            padding: 15px 0;
+
+            font-family: var(--sans);
+        }
+
+
+        .search-input button {
+            padding: 0 10px;
+        }
+
+
+
+        /* =====================================================
+           RESPONSIVIDADE
+        ===================================================== */
+
+        @media (max-width: 1000px) {
+
+            .header {
+                padding: 0 5%;
+            }
+
+
+            .nav {
+                gap: 20px;
+            }
+
+
+            .hero {
+                grid-template-columns: 1fr;
+            }
+
+
+            .hero-content {
+                padding: 80px 8%;
+
+                min-height: 500px;
+            }
+
+
+            .hero-image {
+                height: 500px;
+            }
+
+
+            .category-grid,
+            .products-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+
+            .footer-main {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+
+
+        @media (max-width: 700px) {
+
+            .header {
+                height: 72px;
+            }
+
+
+            .nav {
+                position: absolute;
+
+                top: 72px;
+
+                left: 0;
+                right: 0;
+
+                background: white;
+
+                display: none;
+
+                flex-direction: column;
+
+                padding: 25px 7%;
+
+                border-bottom: 1px solid #eeeeee;
+
+                gap: 15px;
+            }
+
+
+            .nav.show {
+                display: flex;
+            }
+
+
+            .menu-btn {
+                display: block;
+            }
+
+
+            .hero-content {
+                padding: 70px 7%;
+            }
+
+
+            .hero h1 {
+                font-size: 50px;
+            }
+
+
+            .hero-buttons {
+                align-items: flex-start;
+
+                flex-direction: column;
+            }
+
+
+            .hero-image {
+                height: 400px;
+            }
+
+
+            .discount {
+                left: 25px;
+
+                top: 25px;
+
+                width: 85px;
+                height: 85px;
+            }
+
+
+            .discount strong {
+                font-size: 25px;
+            }
+
+
+            .section {
+                padding: 70px 7%;
+            }
+
+
+            .section-title {
+                align-items: flex-start;
+
+                flex-direction: column;
+
+                gap: 20px;
+            }
+
+
+            .section-title h2 {
+                font-size: 34px;
+            }
+
+
+            .category-grid,
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+
+
+            .product-image {
+                height: 360px;
+            }
+
+
+            .promo {
+                margin: 30px 7% 70px;
+
+                padding: 55px 30px;
+            }
+
+
+            .promo h2 {
+                font-size: 38px;
+            }
+
+
+            .promo-number {
+                display: none;
+            }
+
+
+            .benefits {
+                padding: 0 7% 70px;
+
+                grid-template-columns: 1fr;
+
+                gap: 30px;
+            }
+
+
+            .footer-main {
+                grid-template-columns: 1fr;
+
+                gap: 40px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ===================================================== -->
+
+    <header class="header">
+
+
+        <!-- LOGO -->
+
+        <a href="#" class="logo">
+
+            <div class="logo-symbol">
+                V
+            </div>
+
+            <div class="logo-text">
+
+                <strong>VELLURE</strong>
+
+                <small>CALÇADOS</small>
+
+            </div>
+
+        </a>
+
+
+        <!-- MENU -->
+
+        <nav class="nav" id="nav">
+
+            <a href="#" class="active">
+                Home
+            </a>
+
+            <a href="calçados.html">
+                Calçados
+            </a>
+
+            <a href="categorias.html">
+                Categorias
+            </a>
+
+            <a href="contato.html">
+                Contato
+            </a>
+
+        </nav>
+
+
+        <!-- ÍCONES -->
+
+        <div class="header-icons">
+
+            <button id="searchButton">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+            </button>
+
+
+            <button>
+
+                <i class="fa-solid fa-bag-shopping"></i>
+
+                <span class="cart-count">
+                    0
+                </span>
+
+            </button>
+
+
+            <button class="menu-btn" id="menuButton">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         HERO
+    ===================================================== -->
+
+    <main>
+
+
+        <section class="hero">
+
+
+            <div class="hero-content">
+
+
+                <p class="eyebrow">
+                    NOVA COLEÇÃO • 2026
+                </p>
+
+
+                <h1>
+
+                    Seu estilo começa
+
+                    <span>
+                        pelos pés.
+                    </span>
+
+                </h1>
+
+
+                <p class="hero-description">
+
+                    Descubra calçados que combinam
+                    conforto, personalidade e elegância
+                    para todos os momentos.
+
+                </p>
+
+
+                <div class="hero-buttons">
+
+
+                    <a href="calçados.html" class="btn-primary">
+
+                        Conheça nossos produtos
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </a>
+
+
+                    <a href="categorias.html" class="btn-secondary">
+
+                        Ver categorias
+
+                    </a>
+
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-image">
+
+
+                <div class="discount">
+
+                    <strong>
+                        30%
+                    </strong>
+
+                    <span>
+                        OFF
+                    </span>
+
+                </div>
+
+
+                <img
+                    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1200&q=85"
+                    alt="Tênis vermelho da nova coleção">
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             CATEGORIAS
+        ===================================================== -->
+
+        <section class="section categories" id="categorias">
+
+
+            <div class="section-title">
+
+                <div>
+
+                    <p class="eyebrow">
+                        EXPLORE
+                    </p>
+
+                    <h2>
+                        Encontre o seu estilo
+                    </h2>
+
+                </div>
+
+
+                <a href="calçados.html" class="section-link">
+
+                    Ver todos
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <div class="category-grid">
+
+
+                <a href="calçados.html" class="category-card">
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-person-running"></i>
+
+                    </div>
+
+                    <h3>
+                        Esportivos
+                    </h3>
+
+                    <p>
+                        Conforto para acompanhar
+                        seu ritmo.
+                    </p>
+
+                </a>
+
+
+                <a href="calçados.html" class="category-card">
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-shoe-prints"></i>
+
+                    </div>
+
+                    <h3>
+                        Casuais
+                    </h3>
+
+                    <p>
+                        Estilo para todos
+                        os dias.
+                    </p>
+
+                </a>
+
+
+                <a href="calçados.html" class="category-card">
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-user-tie"></i>
+
+                    </div>
+
+                    <h3>
+                        Sociais
+                    </h3>
+
+                    <p>
+                        Elegância para
+                        momentos especiais.
+                    </p>
+
+                </a>
+
+
+                <a href="calçados.html" class="category-card">
+
+                    <div class="category-icon">
+
+                        <i class="fa-solid fa-child"></i>
+
+                    </div>
+
+                    <h3>
+                        Infantis
+                    </h3>
+
+                    <p>
+                        Pequenos passos,
+                        grandes aventuras.
+                    </p>
+
+                </a>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             PRODUTOS
+        ===================================================== -->
+
+        <section class="section featured" id="calcados">
+
+
+            <div class="section-title">
+
+                <div>
+
+                    <p class="eyebrow">
+                        SELEÇÃO VELLURE
+                    </p>
+
+                    <h2>
+                        Mais desejados
+                    </h2>
+
+                </div>
+
+
+                <a href="#" class="section-link">
+
+                    Ver coleção
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+            </div>
+
+
+
+            <div class="products-grid">
+
+
+                <!-- PRODUTO 1 -->
+
+                <article class="product-card">
+
+
+                    <div class="product-image">
+
+                        <span class="tag">
+                            NOVO
+                        </span>
+
+
+                        <button class="favorite">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+
+                        <img
+                            src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80"
+                            alt="Tênis esportivo vermelho">
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <p class="product-category">
+                            Esportivo
+                        </p>
+
+                        <h3>
+                            Urban Red
+                        </h3>
+
+
+                        <div class="product-bottom">
+
+                            <strong class="product-price">
+                                R$ 249,90
+                            </strong>
+
+
+                            <button class="add-cart">
+
+                                <i class="fa-solid fa-plus"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- PRODUTO 2 -->
+
+                <article class="product-card">
+
+
+                    <div class="product-image">
+
+
+                        <button class="favorite">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+
+                        <img
+                            src="https://images.unsplash.com/photo-1560343090-f0409e92791a?auto=format&fit=crop&w=800&q=80"
+                            alt="Tênis casual branco">
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <p class="product-category">
+                            Casual
+                        </p>
+
+                        <h3>
+                            Classic White
+                        </h3>
+
+
+                        <div class="product-bottom">
+
+                            <strong class="product-price">
+                                R$ 219,90
+                            </strong>
+
+
+                            <button class="add-cart">
+
+                                <i class="fa-solid fa-plus"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- PRODUTO 3 -->
+
+                <article class="product-card">
+
+
+                    <div class="product-image">
+
+
+                        <span class="tag sale">
+                            -20%
+                        </span>
+
+
+                        <button class="favorite">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+
+                        <img
+                            src="https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=800&q=80"
+                            alt="Sapato social preto">
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <p class="product-category">
+                            Social
+                        </p>
+
+                        <h3>
+                            Black Classic
+                        </h3>
+
+
+                        <div class="product-bottom">
+
+
+                            <div class="price-box">
+
+                                <span class="old-price">
+                                    R$ 349,90
+                                </span>
+
+                                <strong class="product-price">
+                                    R$ 279,90
+                                </strong>
+
+                            </div>
+
+
+                            <button class="add-cart">
+
+                                <i class="fa-solid fa-plus"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+
+                <!-- PRODUTO 4 -->
+
+                <article class="product-card">
+
+
+                    <div class="product-image">
+
+
+                        <span class="tag">
+                            NOVO
+                        </span>
+
+
+                        <button class="favorite">
+
+                            <i class="fa-regular fa-heart"></i>
+
+                        </button>
+
+
+                        <img
+                            src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=800&q=80"
+                            alt="Tênis esportivo cinza">
+
+                    </div>
+
+
+                    <div class="product-info">
+
+                        <p class="product-category">
+                            Esportivo
+                        </p>
+
+                        <h3>
+                            Motion Grey
+                        </h3>
+
+
+                        <div class="product-bottom">
+
+                            <strong class="product-price">
+                                R$ 299,90
+                            </strong>
+
+
+                            <button class="add-cart">
+
+                                <i class="fa-solid fa-plus"></i>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             PROMOÇÃO
+        ===================================================== -->
+
+        <section class="promo">
+
+
+            <div>
+
+
+                <p class="eyebrow">
+                    OFERTA ESPECIAL
+                </p>
+
+
+                <h2>
+
+                    Seu próximo par
+
+                    <span>
+                        está aqui.
+                    </span>
+
+                </h2>
+
+
+                <p class="promo-description">
+
+                    Aproveite até <strong>30% OFF</strong>
+                    em modelos selecionados da nossa coleção.
+
+                </p>
+
+
+                <a href="#calcados" class="promo-button">
+
+                    Aproveitar promoção
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </a>
+
+
+            </div>
+
+
+            <div class="promo-number">
+
+                30<span>%</span>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =====================================================
+             BENEFÍCIOS
+        ===================================================== -->
+
+        <section class="benefits">
+
+
+            <div class="benefit">
+
+                <i class="fa-solid fa-truck-fast"></i>
+
+                <div>
+
+                    <h3>
+                        Entrega rápida
+                    </h3>
+
+                    <p>
+                        Receba seu pedido com segurança.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <i class="fa-solid fa-credit-card"></i>
+
+                <div>
+
+                    <h3>
+                        Pagamento seguro
+                    </h3>
+
+                    <p>
+                        Compre com tranquilidade.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="benefit">
+
+                <i class="fa-solid fa-rotate-left"></i>
+
+                <div>
+
+                    <h3>
+                        Troca fácil
+                    </h3>
+
+                    <p>
+                        Processo simples e rápido.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer id="contato">
+
+
+        <div class="footer-main">
+
+
+            <div>
+
+                <a href="#" class="logo footer-logo">
+
+                    <div class="logo-symbol">
+                        V
+                    </div>
+
+                    <div class="logo-text">
+
+                        <strong>
+                            VELLURE
+                        </strong>
+
+                        <small>
+                            CALÇADOS
+                        </small>
+
+                    </div>
+
+                </a>
+
+
+                <p class="footer-brand-description">
+
+                    Estilo, conforto e personalidade
+                    em cada passo.
+
+                </p>
+
+
+                <div class="socials">
+
+                    <a href="#">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Loja
+                </h4>
+
+                <a href="calçados.html">
+                    Calçados
+                </a>
+
+                <a href="categorias.html">
+                    Categorias
+                </a>
+
+                <a href="calçados.html">
+                    Promoções
+                </a>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Atendimento
+                </h4>
+
+                <a href="contato.html">
+                    Contato
+                </a>
+
+                <a href="#">
+                    Trocas e devoluções
+                </a>
+
+                <a href="#">
+                    Perguntas frequentes
+                </a>
+
+            </div>
+
+
+
+            <div class="footer-column">
+
+                <h4>
+                    Fale conosco
+                </h4>
+
+                <p>
+                    (21) 99999-9999
+                </p>
+
+                <p>
+                    contato@vellure.com.br
+                </p>
+
+                <p>
+                    Seg — Sáb: 9h às 19h
+                </p>
+
+            </div>
+
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Vellure Calçados. Todos os direitos reservados.
+            </p>
+
+        </div>
+
+
+    </footer>
+
+
+
+    <!-- =====================================================
+         JANELA DE PESQUISA
+    ===================================================== -->
+
+    <div class="search-overlay" id="searchOverlay">
+
+
+        <div class="search-box">
+
+
+            <button class="close-search" id="closeSearch">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+
+            <p>
+                O que você está procurando?
+            </p>
+
+
+            <div class="search-input">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Buscar calçados..."
+                >
+
+
+                <button id="searchSubmit">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ===================================================== -->
+
+    <script>
+
+
+        /* ================================================
+           MENU MOBILE
+        ================================================ */
+
+        const menuButton =
+            document.getElementById("menuButton");
+
+        const nav =
+            document.getElementById("nav");
+
+
+        menuButton.addEventListener("click", () => {
+
+            nav.classList.toggle("show");
+
+
+            const icon =
+                menuButton.querySelector("i");
+
+
+            if (nav.classList.contains("show")) {
+
+                icon.classList.remove("fa-bars");
+
+                icon.classList.add("fa-xmark");
+
+            }
+
+            else {
+
+                icon.classList.remove("fa-xmark");
+
+                icon.classList.add("fa-bars");
+
+            }
+
+        });
+
+
+
+        /* ================================================
+           FECHAR MENU AO CLICAR EM UM LINK
+        ================================================ */
+
+        document.querySelectorAll(".nav a").forEach(link => {
+
+            link.addEventListener("click", () => {
+
+                nav.classList.remove("show");
+
+                const icon =
+                    menuButton.querySelector("i");
+
+                icon.classList.remove("fa-xmark");
+
+                icon.classList.add("fa-bars");
+
+            });
+
+        });
+
+
+
+        /* ================================================
+           PESQUISA
+        ================================================ */
+
+        const searchButton =
+            document.getElementById("searchButton");
+
+        const searchOverlay =
+            document.getElementById("searchOverlay");
+
+        const closeSearch =
+            document.getElementById("closeSearch");
+
+        const searchInput =
+            document.getElementById("searchInput");
+
+        const searchSubmit =
+            document.getElementById("searchSubmit");
+
+
+        searchButton.addEventListener("click", () => {
+
+            searchOverlay.classList.add("show");
+
+            setTimeout(() => {
+
+                searchInput.focus();
+
+            }, 100);
+
+        });
+
+
+        closeSearch.addEventListener("click", () => {
+
+            searchOverlay.classList.remove("show");
+
+        });
+
+
+        searchOverlay.addEventListener("click", (event) => {
+
+            if (event.target === searchOverlay) {
+
+                searchOverlay.classList.remove("show");
+
+            }
+
+        });
+
+
+
+        /* ================================================
+           REALIZAR PESQUISA
+        ================================================ */
+
+        function realizarBusca() {
+
+            const termo =
+                searchInput.value.trim();
+
+
+            if (termo === "") {
+
+                alert("Digite o nome de um calçado.");
+
+                return;
+
+            }
+
+
+            alert(
+                "Você pesquisou por: " + termo
+            );
+
+        }
+
+
+        searchSubmit.addEventListener(
+            "click",
+            realizarBusca
+        );
+
+
+        searchInput.addEventListener(
+            "keydown",
+            (event) => {
+
+                if (event.key === "Enter") {
+
+                    realizarBusca();
+
+                }
+
+            }
+        );
+
+
+
+        /* ================================================
+           FAVORITOS
+        ================================================ */
+
+        const favoriteButtons =
+            document.querySelectorAll(".favorite");
+
+
+        favoriteButtons.forEach(button => {
+
+            button.addEventListener("click", () => {
+
+
+                const icon =
+                    button.querySelector("i");
+
+
+                if (
+                    icon.classList.contains("fa-regular")
+                ) {
+
+                    icon.classList.remove(
+                        "fa-regular"
+                    );
+
+                    icon.classList.add(
+                        "fa-solid"
+                    );
+
+                    button.style.color =
+                        "#b45f45";
+
+                }
+
+                else {
+
+                    icon.classList.remove(
+                        "fa-solid"
+                    );
+
+                    icon.classList.add(
+                        "fa-regular"
+                    );
+
+                    button.style.color =
+                        "";
+
+                }
+
+            });
+
+        });
+
+
+
+        /* ================================================
+           CARRINHO
+        ================================================ */
+
+        let cart = 0;
+
+
+        const cartCount =
+            document.querySelector(".cart-count");
+
+
+        const addButtons =
+            document.querySelectorAll(".add-cart");
+
+
+        addButtons.forEach(button => {
+
+
+            button.addEventListener("click", () => {
+
+
+                cart++;
+
+
+                cartCount.textContent =
+                    cart;
+
+
+                button.innerHTML =
+                    '<i class="fa-solid fa-check"></i>';
+
+
+                setTimeout(() => {
+
+                    button.innerHTML =
+                        '<i class="fa-solid fa-plus"></i>';
+
+                }, 1200);
+
+
+            });
+
+        });
+
+
+
+        /* ================================================
+           ESC FECHA PESQUISA
+        ================================================ */
+
+        document.addEventListener(
+            "keydown",
+            (event) => {
+
+                if (event.key === "Escape") {
+
+                    searchOverlay.classList.remove(
+                        "show"
+                    );
+
+                    nav.classList.remove(
+                        "show"
+                    );
+
+                }
+
+            }
+        );
+
+
+
+        /* ================================================
+           ANIMAÇÃO SUAVE DOS CARDS
+        ================================================ */
+
+        const cards =
+            document.querySelectorAll(
+                ".product-card, .category-card"
+            );
+
+
+        const observer =
+            new IntersectionObserver(
+                entries => {
+
+                    entries.forEach(entry => {
+
+                        if (entry.isIntersecting) {
+
+                            entry.target.style.opacity =
+                                "1";
+
+                            entry.target.style.transform =
+                                "translateY(0)";
+
+                        }
+
+                    });
+
+                },
+                {
+                    threshold: 0.1
+                }
+            );
+
+
+        cards.forEach(card => {
+
+            card.style.opacity = "0";
+
+            card.style.transform =
+                "translateY(20px)";
+
+            card.style.transition =
+                "opacity .6s ease, transform .6s ease";
+
+            observer.observe(card);
+
+        });
+
+    </script>
+
+</body>
+
+</html>
